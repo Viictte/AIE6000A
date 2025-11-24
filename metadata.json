@@ -1,0 +1,7 @@
+{
+  "name": "LittleHero Storybook",
+  "description": "An early education app that turns your child into the hero of famous stories using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
